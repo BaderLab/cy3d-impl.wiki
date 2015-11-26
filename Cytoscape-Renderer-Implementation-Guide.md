@@ -30,7 +30,7 @@ to create your own custom renderer App for Cytoscape.
   * In Cy3D the "canvas" is a GLJPanel which is a special panel that can render a 3D scene using OpenGL.
   * See [Cy3DRenderingEngine.java](https://github.com/BaderLab/cy3d-impl/blob/master/src/main/java/org/baderlab/cy3d/internal/Cy3DRenderingEngine.java)
 
-* Implement CyNetworkView, View<CyEdge> and View<CyNode>
+* Implement CyNetworkView, View\<CyEdge\> and View\<CyNode\>
   * These are your "view model" objects that represent the visible network, nodes and edges.
   * Each View object must have a unique SUID. These should be generated using SUIDFactory.getNextSUID().
   * The main job of these objects is to store visual properties. For this reason Cy3D has a base class called Cy3DView for
@@ -56,7 +56,6 @@ to create your own custom renderer App for Cytoscape.
   
 * (Optional) Pop-up menus.
   * Your renderer may provide access to some of the same context menu actions as the 2D renderer, however this is not easy to achieve.
-  * For an example of how this can be done see
   * Keep in mind that many of the menu actions are not multi-renderer aware and will fail with a ClassCastException when used with
     a renderer that is not the default 2D renderer. These actions should be filtered out.
  
