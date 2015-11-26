@@ -7,7 +7,7 @@ to create your own custom renderer App for Cytoscape.
   * Provides the display name and unique ID of your renderer.
   * Creates instances of RenderingEngineFactory.
   * Creates instances of CyNetworkViewFactory.
-  * See [Cy3DNetworkViewRenderer.java](src/main/java/org/baderlab/cy3d/internal/Cy3DNetworkViewRenderer.java)
+  * See [Cy3DNetworkViewRenderer.java](https://github.com/BaderLab/cy3d-impl/blob/master/src/main/java/org/baderlab/cy3d/internal/Cy3DNetworkViewRenderer.java)
   
 * Implement RendereringEngineFactory
   * You should provide two rendering engine factories, one for the main view, and another for the smaller birds-eye view.
@@ -19,7 +19,7 @@ to create your own custom renderer App for Cytoscape.
   * In Cy3D there is one class Cy3DRenderingEngineFactory that implements RenderingEngineFactory. 
     Two instances are created, each is parameterized with a GraphicsConfigurationFactory
     which provides functionality that is specific to the main view or the birds-eye view.
-  * See [Cy3DRenderingEngineFactory.java](src/main/java/org/baderlab/cy3d/internal/Cy3DRenderingEngineFactory.java)
+  * See [Cy3DRenderingEngineFactory.java](https://github.com/BaderLab/cy3d-impl/blob/master/src/main/java/org/baderlab/cy3d/internal/Cy3DRenderingEngineFactory.java)
 
 * Implement CyNetworkViewFactory
   * Creates instances of CyNetworkView.
@@ -28,7 +28,7 @@ to create your own custom renderer App for Cytoscape.
   * Creates and initializes a "canvas" for drawing. 
   * Attaches Mouse and Keyboard listeners to the "canvas" to handle input.
   * In Cy3D the "canvas" is a GLJPanel which is a special panel that can render a 3D scene using OpenGL.
-  * See [Cy3DRenderingEngine.java](src/main/java/org/baderlab/cy3d/internal/Cy3DRenderingEngine.java)
+  * See [Cy3DRenderingEngine.java](https://github.com/BaderLab/cy3d-impl/blob/master/src/main/java/org/baderlab/cy3d/internal/Cy3DRenderingEngine.java)
 
 * Implement CyNetworkView, View<CyEdge> and View<CyNode>
   * These are your "view model" objects that represent the visible network, nodes and edges.
