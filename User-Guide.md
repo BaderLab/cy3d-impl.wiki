@@ -1,5 +1,3 @@
-### User Guide
-
 Place the App Jar file under the `CytoscapeConfiguration/3/apps/installed` folder and start Cytoscape.
 
 * To create a 3D view:
