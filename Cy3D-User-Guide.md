@@ -31,8 +31,10 @@ Place the App Jar file under the `CytoscapeConfiguration/3/apps/installed` folde
   * 3D Spherical
   * 3D Force Directed (BioLayout)
 * Additionally there are two other ways to manipulate the graph which are implemented as layouts:
-  * Flatten graph. This sets the Z coordinate of every node to zero. It is useful if you would like to apply a 2D layout, 
+  * Flatten graph 
+    * Sets the Z coordinate of every node to zero. It is useful if you would like to apply a 2D layout, 
     because most of the existing 2D layouts just ignore the Z coordinate. Apply the Flatten layout before or after applying a 2D 
     layout to fix the results of the 2D layout.
-  * Center graph. Computes the centroid of all the nodes and translates the graph so that the centroid is the new origin.
+  * Center graph 
+    * Computes the centroid of all the nodes and translates the graph so that the centroid is the new origin.
   
